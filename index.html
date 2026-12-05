@@ -3,173 +3,32 @@
 <head>
     <title> Bulby</title>
     <link rel="shortcut icon" href="images/favicon bulby.jpg" type="image/x-icon">
-    <!-- internal css -->
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            border-box
-        }
+    <link rel="stylesheet" href="style.css">
 
-
-
-        .hero {
-            background-image: url(images/hero\ banner.jpg);
-            height: 500px;
-            ma;
-        }
-
-
-        .hero {
-            background-image: url(images/hero\ banner.jpg);
-            height: 500px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background-position: 15%;
-            margin-bottom: 50px;
-        }
-
-        .hero div {
-            background-color: rgba(0, 0, 0, 0.595);
-            color: whitesmoke;
-            width: 70%;
-            padding: 3rem;
-            text-align: center;
-        }
-
-        .hero h1 {
-            color: #E6D484;
-            font-size: 3rem;
-            margin-bottom: 15px;
-        }
-
-        .hero h5 {
-            color: white;
-            margin-bottom: 5px;
-        }
-
-        .hero p {
-            margin-bottom: 10px;
-        }
-
-        .hero section {}
-
-        .hero div {
-            background-color: rgba(0, 0, 0, 0.595);
-            color: whitesmoke;
-            width: 70%;
-            padding: 3rem;
-            text-align: center;
-        }
-
-        .hero button {
-            padding: 10px;
-        }
-
-
-
-
-
-        /* about */
-
-        .about {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 4rem;
-            gap: 3rem;
-        }
-
-        .about aside {
-            flex: 1;
-        }
-
-
-        .about h2 {
-            font-size: 3.5rem;
-            color: #f1da0dc2;
-            margin-bottom: 10px;
-        }
-
-        .about h5 {
-            font-size: 1.5rem;
-            margin-bottom: 15px;
-        }
-
-        .about p {
-            margin-bottom: 10px;
-        }
-
-
-
-        /* Product*/
-        .product .second {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            padding: 3rem;
-            gap: 3rem;
-        }
-
-        .product aside {
-            background-color: blue;
-            height: 500px;
-            padding: 3rem;
-        }
-
-        .product div {
-            width: 40%;
-        }
-
-
-
-        /*footer  */
-
-        footer {
-            background-color: black;
-            color: white;
-            padding: 3rem;
-        }
-
-
-        footer section {
-            display: flex;
-            padding: 2rem;
-            gap: 2rem;
-            justify-content: space-between;
-            margin-bottom: 20px;
-        }
-
-        footer aside {
-            flex: 1
-        }
-
-        footer li {
-            list-style-type: none;
-            margin-bottom: 10px;
-        }
-
-
-        footer h4 {
-            color: #e6d484;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-        }
-    </style>
-
-
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
     <title>Bulbly</title>
 </head>
 
 <body>
-    <header style="background-color:black; color: white;
-   display: flex; align-items: center;
-   justify-content: space-between;">
+
+    <i class="fa-solid fa-circle-chevron-up" id="tothetop"></i>
+
+    <header>
+
         <img src="images/bulby-light.png" height="100px" alt="">
 
-        <nav> Welcome|About|Collection|Shop Now|Contact us</nav>
+        <nav>
+            <a href="#">Welcome</a>
+            <a href="#About">About</a>
+            <a href="#product">Products</a>
+            <a href="#Shop Now">Shop Now</a>
+            <a href="#Contact us">Contact us</a>
+        </nav>
+
+        <i class="fa-solid fa-bars icon"></i>
 
     </header>
 
@@ -193,7 +52,7 @@
 
     <!-- about -->
 
-    <main class="about">
+    <main class="about" id="About">
 
         <aside>
 
@@ -213,7 +72,7 @@
         </aside>
 
 
-        <aside> <img src="images/about bubly.jpg" width"100%" alt=></aside>
+        <aside> <img src="images/about bubly.jpg" width="100%" alt=></aside>
 
 
 
@@ -221,9 +80,13 @@
 
 
     <!-- product -->
-    <main class=" product">
+    <main class=" product" id="product">
 
         <section class=" first">
+
+            <h3>Explore Our Products</h3>
+            <p> Discover lighting solutions designed to brighten your home, complement your style, and make every space
+                feel just right.</p>
 
         </section>
 
@@ -248,58 +111,172 @@
 
             <aside
                 style="background-image: linear-gradient(to right, rgba(255, 255, 255, 0.925), rgba(255, 255, 255, 0)), url(images/product2.jpg);background-repeat: no-repeat; background-size: cover;"
-                ;> </aside>
+                ;>
+                <div>
 
-            <div>
+                    <span>02</span>
 
-                <span>02</span>
+                    <h3>Decorative Bulbs</h3>
 
-                <h3>Decorative Bulbs</h3>
+                    <p> Add warmth and personality to your interiors with decorative bulbs that combine attractive
+                        designs with beautiful illumination.</p>
 
-                <p> Add warmth and personality to your interiors with decorative bulbs that combine attractive
-                    designs with beautiful illumination.</p>
-
-            </div>
-
+                </div>
+            </aside>
             <aside
                 style="background-image: linear-gradient(to right, rgba(255, 255, 255, 0.925), rgba(255, 255, 255, 0)), url(images/product3.jpg);background-repeat: no-repeat; background-size: cover;">
+
+                <div>
+
+                    <span>03</span>
+
+                    <h3>Ceiling Lights</h3>
+                    <p>Give your home a stylish finish with modern ceiling lights designed to complement living rooms,
+                        bedrooms, dining areas, and offices.</p>
+
+                </div>
+
             </aside>
-
-            <div>
-
-                <span>03</span>
-
-                <h3>Ceiling Lights</h3>
-                <p>Give your home a stylish finish with modern ceiling lights designed to complement living rooms,
-                    bedrooms, dining areas, and offices.</p>
-
-            </div>
 
             <aside
                 style="background-image: linear-gradient(to right, rgba(255, 255, 255, 0.925), rgba(255, 255, 255, 0)), url(images/product4.jpg);background-repeat: no-repeat; background-size: cover;">
+
+
+                <div>
+
+                    <span>04</span>
+
+                    <h3>Pendant Lights</h3>
+                    <p>
+                        Create a striking focal point with elegant pendant lights that bring character, sophistication,
+                        and warmth to your interior spaces.
+
+                    </p>
+                </div>
             </aside>
-
-            <div>
-
-                <span>04</span>
-
-                <h3>Pendant Lights</h3>
-                <p>
-                    Create a striking focal point with elegant pendant lights that bring character, sophistication,
-                    and warmth to your interior spaces.
-
-                </p>
-            </div>
-
         </section>
     </main>
 
 
 
+<!-- Why choose us -->
+
+<main class="Why">
+
+ <section class="top">
+    <span>Why Choose Us</span>
+<h2>The BULBLY Difference</h2>
+ <p>More than lighting, we help you create spaces that feel brighter, more comfortable, and beautifully designed.</p>
+
+ </section>
+
+<section class="bottom">
+    <aside>	
+        <i class="fa-solid fa-burger"></i>
+    <h4>Quality Products</h4>
+     <p>Discover lighting options selected for dependable performance and everyday use.</p>
+     </aside>
+
+    <aside>
+       <i class="fa-solid fa-burger"></i> 
+        <h4>Energy-Efficient Choices</h4>
+    <p> Explore LED lighting options designed to provide illumination while helping reduce energy consumption.</p>
+        </aside>
+
+    <aside>
+        <i class="fa-solid fa-burger"></i>
+    <h4>Stylish Designs</h4>
+     <p>Find modern and decorative lighting that complements different interior styles.</p>
+    </aside>
+
+    <aside>
+       <i class="fa-solid fa-burger"></i> 
+        <h4>Affordable Options</h4>
+        <p>Choose lighting products to suit different needs, preferences, and budgets.</p>
+    </aside>
+
+</section>
+
+</main>
+
+
+<!-- Promotion -->
+<main class="promotion">
+
+<section>
+
+<span>Brighten Your Home.</span> 
+<h2>Transform Your Space.</h2>
+<p>The right lighting can change everything. Discover beautiful lighting solutions that bring comfort, style, and brightness into your everyday life with BULBLY.</p>
+<button>Discover Our Products</button>
+
+
+</section>
+</main>
+
+
+<!-- Contact us -->
+
+
+<main class="Contact">
+
+<section class="Form">
+    <h3>Fill The Form</h3>
+
+<form action="">
+
+<div>
+<label for=""> Full Name</label>
+<input type="text">
+</div>
+
+<div>
+
+  <label for="">Phone Number</label> 
+  <input type="text"> 
+</div>
+
+<div>
+<label for="">Email</label>
+<input type="email">
+</div>
+
+<div>
+
+<label for="">Subject</label>
+<input type="text">
+</div>
+
+<div>
+<label for="">Your Message</label>
+<textarea name="" id=""></textarea></div>
+
+<input type="submit" value="Send Message">
+
+</form>
 
 
 
+</section>
 
+<section>
+Contact us
+<span>Get in Touch</span>
+<h2>Let's Find Your Perfect Light</h2>
+
+<p>Need help choosing the right bulbs or lighting products for your space? Have questions about our products or need assistance with your lighting needs? Get in touch with us. We would be happy to help you discover the right lighting solutions.</p>
+
+Contact information
+
+<p><strong>Phone:</strong><a href="tel:+234 800 000 0000">+234 800 000 0000</a></p>
+<p><strong>Email:</strong><a href="mailto:hello@bulbly.com">hello@bulbly.com</a></p>
+<p><strong>Location:</strong> Lagos, Nigeria</p>
+<p><strong>Business hours:</strong> Monday – Saturday, 9:00 AM – 6:00 PM</p>
+
+
+</section>
+
+</main>
 
 
     <!-- Footer -->
